@@ -1,0 +1,169 @@
+body {
+  font-family: 'Source Sans Pro', Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+#timeline {
+  display: flex;
+  justify-content: center;
+  background-image: url("");
+  background-size: cover;
+  max-width: 80%;
+  margin: 0 auto;
+}
+
+.border {
+  border-style: dashed;
+  border-color: #77e979;
+  border-width: 10px;
+  padding-top: -10px;
+  border-radius: 20px;
+}
+
+.background-dev {
+  background-size: cover;
+}
+
+.tl-item {
+  transform: translate3d(0, 0, 0);
+  position: relative;
+  width: 100%;
+  height: auto;
+  min-height: 600px;
+  color: #fff;
+  overflow: hidden;
+  transition: width 0.5s ease, border 0.5s ease;
+
+  border: 1px solid #5DCE49;
+  border-radius: 20px;
+
+  &:before,
+  &:after {
+    transform: translate3d(0, 0, 0);
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  &:after {
+    background: transparentize(#031625, 0.15);
+    opacity: 1;
+    transition: opacity 0.5s ease;
+  }
+
+  &:before {
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 1) 75%);
+    z-index: 1;
+    opacity: 0;
+    transform: translate3d(0, 0, 0) translateY(50%);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+  }
+
+  &:hover {
+    width: 100%;
+
+    &:after {
+      opacity: 0;
+    }
+
+    &:before {
+      opacity: 1;
+      transform: translate3d(0, 0, 0) translateY(0);
+      transition: opacity 1s ease, transform 1s ease 0.25s;
+    }
+
+    .tl-content {
+      opacity: 1;
+      transform: translateY(0);
+      transition: all 0.75s ease 0.5s;
+    }
+
+    .tl-bg {
+      filter: grayscale(0);
+    }
+  }
+}
+
+.tl-content {
+  transform: translate3d(0, 0, 0) translateY(25px);
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  margin: 0 1.618em;
+  top: 55%;
+  opacity: 0;
+
+  h1 {
+    font-family: 'Pathway Gothic One', Helvetica Neue, Helvetica, Arial, sans-serif;
+    text-transform: uppercase;
+    color: #1779cf;
+    font-size: 1.44rem;
+    font-weight: normal;
+  }
+}
+
+.tl-year {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-50%);
+  z-index: 1;
+  border-top: 1px solid #5DCE49;
+  border-bottom: 1px solid #5DCE49;
+
+  p {
+    font-family: 'Pathway Gothic One', Helvetica Neue, Helvetica, Arial, sans-serif;
+    font-size: 1.728rem;
+    line-height: 0;
+  }
+}
+
+.tl-bg {
+  transform: translate3d(0, 0, 0);
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-size: cover;
+  background-position: center center;
+  transition: filter 0.5s ease;
+  filter: grayscale(100%);
+}
+
+/* Media Queries */
+@media screen and (min-width: 576px) {
+  #timeline {
+    max-width: 90%;
+  }
+
+  .tl-item {
+    width: 50%;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  #timeline {
+    max-width: 80%;
+  }
+
+  .tl-item {
+    width: 33.333%;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .tl-item {
+    width: 25%;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .tl-item {
+    width: 20%;
+  }
+}

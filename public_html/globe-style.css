@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+#globeCanvas {
+  height: 900px;
+  margin: -150px;
+}
+
+.globe-container {
+  position: relative;
+  z-index: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.download-btn{
+  margin-bottom: 80px;
+}
+
+

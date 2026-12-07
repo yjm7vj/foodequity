@@ -1,0 +1,240 @@
+@font-face {
+  font-family: "Poppins";
+  src: url(../fonts/Poppins-Bold.ttf);
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url(../fonts/Poppins-SemiBold.ttf);
+}
+
+ .alcohol-makes-me-feel-good {
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    height: 1000px;
+  }
+
+  .fob-girl {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100%;
+    width: 100%;
+  }
+
+  .background-animation {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url("CoverBlur.webp");
+    animation: zoomIn 10s linear forwards;
+    background-size: cover;
+  }
+
+.background-animation-ai {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url("lake_final.webp");
+  animation: zoomIn 10s linear forwards;
+  background-size: cover;
+}
+
+  .container {
+    position: relative;
+    z-index: 1;
+    text-align: left;
+  }
+
+  .banner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 1;
+  }
+
+  .banner-title {
+    font-size: 89px;
+    color: white;
+    font-family: "Poppins";
+    margin-bottom: 10px;
+  }
+.banner-title-ai {
+  font-size: 89px;
+  color: black;
+  font-family: "Poppins";
+  margin-bottom: 10px;
+}
+
+.banner-desc {
+  font-size: 25px;
+  color: black;
+  font-family: "Poppins";
+  margin-bottom: 40px;
+}
+.banner-desc-ai {
+  font-size: 25px;
+  color: black;
+  font-family: "Poppins";
+  margin-bottom: 40px;
+}
+
+
+.emphasis-color {
+  color: #FFFFFF;
+  font-family: "Poppins";
+
+}
+  .banner-donate {
+      background-color: #ffffff;
+      color: black;
+      padding: 14px 45px;
+      font-family: "Poppins";
+      font-size: 18px;
+      border-radius: 28px;
+  }
+
+.banner-donate-ai {
+    background-color: #030303;
+    color: white;
+    padding: 14px 45px;
+    font-family: "Poppins";
+    font-size: 18px;
+    border-radius: 28px;
+}
+
+  @keyframes zoomIn {
+    from {
+      transform: scale(1);
+    }
+    to {
+      transform: scale(1.15);
+    }
+  }
+
+
+@media only screen and (max-width: 768px) {
+  .alcohol-makes-me-feel-good {
+    height: 80vh;
+  }
+
+  .banner-title {
+    font-size: 40px;
+  }
+
+  .banner-donate {
+    padding: 10px 25px;
+    font-size: 14px;
+  }
+
+  .background-animation {
+    background-size: cover;
+  }
+}
+
+@media only screen and (max-width: 390px) {
+  .alcohol-makes-me-feel-good {
+    height: 80vh;
+  }
+
+  .banner-title {
+    font-size: 40px;
+  }
+
+  .banner-donate {
+    padding: 10px 25px;
+    font-size: 14px;
+  }
+
+  .background-animation {
+    background-size: cover;
+  }
+}
+
+/* Larger screens */
+@media only screen and (min-width: 769px) and (max-width: 1024px) {
+  .alcohol-makes-me-feel-good {
+    height: 70vh;
+  }
+
+  .banner-title {
+    font-size: 36px;
+  }
+
+  .banner-donate {
+    padding: 8px 20px;
+    font-size: 12px;
+  }
+
+  .background-animation {
+    background-size: contain;
+  }
+}
+
+/* Tablets and smaller screens */
+@media only screen and (min-width: 481px) and (max-width: 768px) {
+  .alcohol-makes-me-feel-good {
+    height: 60vh;
+  }
+
+  .banner-title {
+    font-size: 32px;
+  }
+
+  .banner-donate {
+    padding: 6px 15px;
+    font-size: 10px;
+  }
+
+  .background-animation {
+    background-size: cover;
+  }
+}
+
+/* Small tablets and mobile landscape */
+@media only screen and (min-width: 391px) and (max-width: 480px) {
+  .alcohol-makes-me-feel-good {
+    height: 50vh;
+  }
+
+  .banner-title {
+    font-size: 28px;
+  }
+
+  .banner-donate {
+    padding: 5px 12px;
+    font-size: 9px;
+  }
+
+  .background-animation {
+    background-size: cover;
+  }
+}
+
+/* Mobile portrait and smaller */
+@media only screen and (max-width: 390px) {
+  .alcohol-makes-me-feel-good {
+    height: 40vh;
+  }
+
+  .banner-title {
+    font-size: 24px;
+  }
+
+  .banner-donate {
+    padding: 4px 10px;
+    font-size: 8px;
+  }
+
+  .background-animation {
+    background-size: cover;
+  }
+}
+
+

@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "stripe": "^12.9.0",
+    "three": "^0.134.0"
+  }
+}
